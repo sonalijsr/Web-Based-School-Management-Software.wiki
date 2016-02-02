@@ -14,4 +14,4 @@ Other features:
 -	Unlimited premium support
 -	Easy-to-use
 -	Scalability
-You can get to know more by  for our designed  web based school management software by [IFCON](http://www.ifconit.com/) or send an email to sales[at]ifconit.com.
+You can get to know more by  for our designed  [web based school management software](http://schoolpro.ifconit.com/) by [IFCON](http://www.ifconit.com/) or send an email to sales[at]ifconit.com.
